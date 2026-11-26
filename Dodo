@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#dff2ff">
+<title>For Dodo — from Brainu</title>
+<style>
+:root{--ink:#315875;--blue:#73b9e8;--deep:#397fae;--pale:#eaf7ff;--white:#fff;--line:#c8e8fb;--shadow:0 18px 55px #5d9dc522}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at 15% 10%,#fff 0 8%,transparent 32%),linear-gradient(145deg,#f8fcff,#e7f5ff 48%,#d9efff);min-height:100vh;overflow-x:hidden}
+button{font:inherit}.topbar{position:relative;padding:18px 7vw;display:flex;justify-content:space-between;align-items:center;color:#5686a7;font:600 .85rem Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}.topbar span:last-child{letter-spacing:.04em;text-transform:none}
+.hero{min-height:75vh;display:grid;place-items:center;text-align:center;padding:55px 20px 75px;position:relative}.hero:before,.hero:after{content:'✦';position:absolute;color:#8bc8ed;font-size:28px;opacity:.8}.hero:before{top:18%;left:13%}.hero:after{right:14%;bottom:18%;font-size:20px}.eyebrow{font:600 .78rem Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#6d9fbe}.hero h1{font-size:clamp(3rem,9vw,6.8rem);line-height:.98;letter-spacing:-.055em;color:#397eaa;margin:20px 0 12px}.hero h1 em{font-weight:400;color:#78b9e3}.hero p{font-size:1.1rem;line-height:1.7;max-width:490px;margin:0 auto 25px}.name-pair{display:flex;justify-content:center;align-items:center;gap:14px;margin:25px 0;color:#4d8db8;font:700 1rem Arial,sans-serif}.name-pair b{background:#fff;border:1px solid #cce8fa;border-radius:99px;padding:12px 20px;box-shadow:0 8px 20px #70b6df20}.name-pair i{font-style:normal;color:#8bc9ec;font-size:1.3rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;background:#5ca8d9;color:white;padding:14px 24px;cursor:pointer;font:700 .92rem Arial,sans-serif;box-shadow:0 8px 20px #5ca8d944;transition:.2s}.btn:hover{transform:translateY(-2px);background:#438fbe}.btn.secondary{background:white;color:#4d8db8;border:1px solid var(--line);box-shadow:none}.section{width:min(760px,91vw);margin:25px auto 70px}.panel{background:#ffffffd9;border:1px solid #fff;border-radius:28px;padding:clamp(22px,5vw,42px);box-shadow:var(--shadow);backdrop-filter:blur(8px)}.kicker{font:700 .72rem Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#79a9c8}.panel h2{text-align:center;color:#397eaa;font-size:clamp(1.8rem,5vw,2.6rem);margin:10px 0 12px}.intro{text-align:center;line-height:1.7;color:#66869d}.missions{display:grid;gap:14px;margin-top:28px}.mission{padding:20px;border-radius:20px;background:linear-gradient(120deg,#f1f9ff,#e5f4ff);border:1px solid #d8efff}.mission small{font:700 .68rem Arial,sans-serif;letter-spacing:.16em;color:#79a9c8}.mission h3{margin:8px 0;font-size:1.25rem;color:#416f91}.mission p{margin:0 0 14px;line-height:1.5}.answer{width:min(100%,340px);padding:13px 15px;border-radius:13px;border:1px solid #b8def4;background:#fff;color:#315875;font-size:1rem;outline:none}.answer:focus{border-color:#5ca8d9;box-shadow:0 0 0 3px #5ca8d922}.feedback{font: .85rem Arial,sans-serif;min-height:18px;margin:10px 0 0;color:#438b70}.progress{text-align:center;margin:20px 0 0;font:600 .82rem Arial,sans-serif;color:#79a4c0}.hidden{display:none!important}
+.cake-wrap{text-align:center;padding:30px 0 10px}.cake{font-size:5.2rem;filter:drop-shadow(0 8px 8px #7eb6d633);animation:float 2.8s ease-in-out infinite}.birthday-note{text-align:center;line-height:1.8}.birthday-note h2{font-size:clamp(2rem,6vw,3.5rem)}@keyframes float{50%{transform:translateY(-9px)}}
+.promise-list{max-width:480px;margin:25px auto;text-align:left;display:grid;gap:12px}.promise{display:flex;align-items:flex-start;gap:12px;background:#f1f9ff;border:1px solid #dcefff;padding:15px;border-radius:16px;line-height:1.5}.promise input{accent-color:#5ca8d9;margin-top:4px;width:17px;height:17px}.envelope-area{text-align:center;padding:20px}.envelope{font-size:5rem;cursor:pointer;display:inline-block;transition:transform .25s;filter:drop-shadow(0 10px 12px #75b9df33)}.envelope:hover{transform:translateY(-7px) rotate(-3deg)}.letter{margin-top:25px;background:#fbfdff;border:1px solid #d7edfc;border-radius:20px;padding:clamp(18px,4vw,32px);text-align:left;line-height:1.85;font-size:1rem;white-space:normal}.letter p{margin:0 0 18px}.letter p:last-child{margin-bottom:0}.signoff{text-align:center!important;color:#4c91bc;font-weight:bold;margin-top:24px!important}.footer{text-align:center;padding:20px 15px 45px;color:#82a9c2;font: .8rem Arial,sans-serif;letter-spacing:.06em}.floating{position:fixed;z-index:-1;color:#83c4e9;opacity:.22;animation:drift 8s ease-in-out infinite}.f1{top:28%;left:4%;font-size:23px}.f2{top:67%;right:5%;font-size:17px;animation-delay:2s}.f3{top:88%;left:13%;font-size:14px;animation-delay:4s}@keyframes drift{50%{transform:translateY(-18px) rotate(15deg)}}
+@media(max-width:520px){.topbar{padding:15px 5vw;font-size:.7rem}.hero{min-height:68vh}.panel{border-radius:23px}.mission .btn{margin-top:10px}.answer{width:100%}}
+</style>
+</head>
+<body>
+<div class="floating f1">✧</div><div class="floating f2">♡</div><div class="floating f3">✦</div>
+<nav class="topbar"><span>Brainu × Dodo</span><span>30 November · A little surprise</span></nav>
+<header class="hero">
+ <div>
+  <div class="eyebrow">A tiny birthday universe</div>
+  <h1>Happy Birthday,<br><em>Dodo.</em></h1>
+  <p>A little blue-and-white corner of the internet, made especially for you. Ready for your surprises?</p>
+  <div class="name-pair"><b>BRAINU</b><i>♡</i><b>DODO</b></div>
+  <button class="btn" onclick="document.getElementById('missions').scrollIntoView({behavior:'smooth'})">Enter your surprise&nbsp; →</button>
+ </div>
+</header>
+<main>
+<section class="section panel" id="missions">
+ <div class="kicker" style="text-align:center">01 · The little challenge</div>
+ <h2>Three tiny missions</h2>
+ <p class="intro">Dodo, before the birthday surprise unlocks, solve these three very important questions. No cheating. 😂</p>
+ <div class="missions">
+  <article class="mission"><small>MISSION ONE</small><h3>The secret date</h3><p>Enter the birthday date in DDMM format.</p><input class="answer" id="a1" placeholder="Your secret code" autocomplete="off"><button class="btn" onclick="check(1)">Unlock</button><p class="feedback" id="f1"></p></article>
+  <article class="mission"><small>MISSION TWO</small><h3>The real question</h3><p>Who is the official complaints queen?</p><input class="answer" id="a2" placeholder="Who could it be?" autocomplete="off"><button class="btn" onclick="check(2)">Unlock</button><p class="feedback" id="f2"></p></article>
+  <article class="mission"><small>MISSION THREE</small><h3>Dodo's title</h3><p>What is Dodo's unofficial title?</p><input class="answer" id="a3" placeholder="You know this one" autocomplete="off"><button class="btn" onclick="check(3)">Unlock</button><p class="feedback" id="f3"></p></article>
+ </div>
+ <p class="progress" id="progress">0 / 3 missions completed</p>
+</section>
+<section class="section panel hidden" id="birthday">
+ <div class="kicker" style="text-align:center">02 · Your day</div>
+ <div class="cake-wrap"><div class="cake">🎂</div></div>
+ <div class="birthday-note"><h2>HAPPIEST BIRTHDAYYYYY!</h2><p>Dawooooood, your day deserves all the happiness, smiles and beautiful little moments. 💙</p><p>But wait… there's one more thing.</p><button class="btn" onclick="document.getElementById('promises').scrollIntoView({behavior:'smooth'})">There's a letter for you&nbsp; ↓</button></div>
+</section>
+<section class="section panel hidden" id="promises">
+ <div class="kicker" style="text-align:center">03 · Before you open it</div>
+ <h2>Three little promises</h2>
+ <p class="intro">Only Dodo can open this little piece of Brainu's heart. First, promise me these three things. 💌</p>
+ <div class="promise-list">
+  <label class="promise"><input type="checkbox" class="promise-check"> <span>Promise 1: Read every single word.</span></label>
+  <label class="promise"><input type="checkbox" class="promise-check"> <span>Promise 2: Don't skip the emotional parts.</span></label>
+  <label class="promise"><input type="checkbox" class="promise-check"> <span>Promise 3: Don't complain about the long letter. 😂</span></label>
+ </div>
+ <div style="text-align:center"><button class="btn" id="openBtn" disabled onclick="showLetter()" style="opacity:.5">I promise! Open my letter</button></div>
+</section>
+<section class="section panel hidden" id="letterSection">
+ <div class="kicker" style="text-align:center">04 · From Brainu, with love</div>
+ <h2>Your little letter</h2>
+ <div class="envelope-area"><div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open letter" onclick="reveal()">✉️</div><p class="intro" id="tapText">Tap the envelope when you're ready.</p></div>
+ <article class="letter hidden" id="letterContent">
+  <p>HAPPIEST BIRTHDAYYYYY DAWOOOOOD, MERAY DODOOO! 😭❤️🎂</p>
+  <p>Acha g, finally apka birthday aa hi gya. Sb sy phly toh congratulations ke ap ek aur saal baray ho gaye ho, lkin plz age ke sath thori si maturity bhi le ao. Wsy mujy zyda umeed nhi hai. 😂😭Honestly Dodo, mujy smjh nhi aya ky apko birthday wish karte hue tareef karu ya apni complaints ki list khol kar baith jau, kyuki complaints toh itni hain ky shyd birthday ka poora din hi kam par jaye. 😭Ap aur apki narazgiyan! Matlab glti chahy kisi ki bhi ho, naraz aap ne hi hona hota hai. Aur mujy manane ki baari aye toh janab khud hi rooth kar baith jaate hain. Ab banda apko manaye ya apna gussa control kare? 😂 Kbhi kbhi toh dil krta hai apko ek manual gift karun jis par likha ho: "How to handle your own nakhray!" 😭Aur apka busy schedule toh mashallah international level ka hai. Kabhi koi kaam, kabhi koi masroofiyat, kabhi koi bahana. Aapke paas har cheez ka time hota hai bas mujhse baat karne ka time pata nhi kis calendar mein milta hai.🥲Lekin phir kbhi kbhi ap itna pyar dikha dete ho ke meri sari complaints kuch dair ke liye chup ho jati hain. Aur bas isi "kbhi kbhi" ky chkar mein mai phir se apki baton mein aa jati hon. 😭❤️Sach batau toh hum dono ki laraiyan bhi ajeeb hain. Main gussa karti hon, ap naraz ho jaate ho... mai bhi hoti hu😅, phir baat aur barh jaati hai, aur end mein pata nahi kis baat par dobara hansne lagte hain. Hum dono ko shyd ek dusre ko smjhne se phly apna gussa smjhne ki zarorat hai. 😂Lkin in saari complaints ky bawajood, ap mere liye special ho. Main chahti hon ky ap apni life mein bht aagy jao, apne saare dreams poore karo, khush raho aur hamesha apne ap par proud feel karo. May God bless you with happiness, success, gud health &amp; everything beautiful that uhh deserve.Aur han, meri ek choti si birthday wish apne liye bhi hai: kaash aap apne busy schedule mein se thora sa time nikalna seekh jaayein, har baat par naraz hona kam kar dein aur kbhi kbhi bina kisi waja ky bhi mujy mana liya kro🙏😭Itni bhi kya egooo hai baiii? Birthday aapka hai, attitude kyu mera test ho raha hai? 😭😂I hope humari ye silly and unusual fights, endless complaints aur beech beech mein hone wala pyar yu hi chlta rhy, bss thori si understanding aur thora sa extra time bhi add ho jaye.But honestly, Dawood, jokes apart, I really hope this birthday brings uhh the kind of happiness that stays. I hope uhh get everything you've ever prayed for, everything you've silently wished for and even those little things uhh've never told anyone about. May God make your journey beautiful, ur heart peaceful and ur future brighter than you've ever imagined.I hope uhh never lose that little spark in uhh, never stop dreaming big and never let the difficult days make uhh forget how much potential uhh have. I wish to see uhh growing, achieving things, becoming a better version of yourself and making yourself proud. You deserve to experience so many beautiful moments in lifeand I genuinely hope this year gives you plenty of them.And you know what? If I could wrap up happiness, success, peace and a million beautiful moments in one gift box, I'd happily give that entire box to you. Although, knowing you, you'd probably ask me where the actual expensive gift is. 😭😂I don't know what the future holds, but I really hope it holds countless beautiful memories for us. More birthdays, more pictures, more random laughter and more moments that we'll look back at someday and smile about.Ap hamesha khush raho, apny dreams achievekaro aur life mein itna aage tak jao ke apko khud par fakhar ho....And lastly, Dodo, I hope you always have a reason to smile, because if there's one thing I wish for you today, it's a genuinely happy heart. Happy Birthday, once again. You deserve all the love and happiness in the world. ❤️lysmmmmmmmmmmmmmmm😚😚😚😚😚😚😚🫂.</p>
+  <p>I hope someday when you look back at this little website, you don't just remember your birthday. I hope you remember that someone took time to create all these little surprises just to make your day a little more special. Every little detail has a reason, and that reason is you.</p>
+  <p>And please, Dodo, after reading this entire essay, don't you dare say 'bas itna hi?' 😭 I have already used half of my brain, all my patience and probably my entire complaints collection to make this birthday special for you. 😂❤️</p>
+  <p class="signoff">— Always your Brainu 💙</p>
+ </article>
+</section>
+</main>
+<footer class="footer">A little blue surprise, made by Brainu · For Dodo 💙</footer>
+<script>
+const answers={1:'3011',2:'brainu',3:'nakhray king'};const done=new Set();
+function check(n){const value=document.getElementById('a'+n).value.trim().toLowerCase();const feedback=document.getElementById('f'+n);if(value===answers[n]){done.add(n);feedback.textContent='Correct! Mission unlocked. ✨';feedback.style.color='#438b70';document.getElementById('a'+n).disabled=true;document.querySelectorAll('.mission')[n-1].querySelector('button').disabled=true;document.querySelectorAll('.mission')[n-1].querySelector('button').style.opacity='.55';}else{feedback.textContent='Not quite! Try again, Dodo. 😌';feedback.style.color='#b66d82';}document.getElementById('progress').textContent=done.size+' / 3 missions completed';if(done.size===3){['birthday','promises'].forEach(id=>document.getElementById(id).classList.remove('hidden'));setTimeout(()=>document.getElementById('birthday').scrollIntoView({behavior:'smooth'}),450);}}
+document.querySelectorAll('.promise-check').forEach(box=>box.addEventListener('change',()=>{const all=[...document.querySelectorAll('.promise-check')].every(x=>x.checked);const btn=document.getElementById('openBtn');btn.disabled=!all;btn.style.opacity=all?'1':'.5';}));
+function showLetter(){document.getElementById('letterSection').classList.remove('hidden');document.getElementById('letterSection').scrollIntoView({behavior:'smooth'});}
+function reveal(){document.getElementById('letterContent').classList.remove('hidden');document.getElementById('envelope').textContent='💌';document.getElementById('tapText').textContent='A little piece of Brainu, just for you. 💙';document.getElementById('letterContent').scrollIntoView({behavior:'smooth',block:'start'});}
+document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();reveal();}});
+</script>
+</body>
+</html>
